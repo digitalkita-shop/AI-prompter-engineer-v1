@@ -1,0 +1,5 @@
+{
+  "name": "Digitalkita — Prompt Engineer",
+  "description": "An application to generate high-quality text and JSON prompts for LLMs using various inputs and image references, fully client-side for AI Studio Preview.",
+  "requestFramePermissions": []
+}
